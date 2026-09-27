@@ -1,5 +1,11 @@
 # moarchy-store
 
+> **Archived.** moarchy-store is no longer developed. It has been replaced by
+> [App Finder](https://github.com/SimonSchubert/app-finder), which lists the AUR
+> apps that were tested on a phone-sized screen and installs them with yay:
+> `yay -S app-finder`. The `moarchy-store-git` AUR package has been submitted
+> for deletion.
+
 A curated store of Linux phone apps that **actually fit a small screen**.
 
 <p align="center">
